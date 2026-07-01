@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colin McDonough — Security Researcher & AI Developer</title>
+  <meta name="description" content="Colin McDonough — Security researcher, AI/ML developer, CVE author, NVIDIA PSIRT contributor, and open source contributor. Director of Business Development & Technology Partnerships at 50 Words LLC." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Colin McDonough — Security Researcher & AI Developer" />
+  <meta property="og:description" content="CVE-2026-24222 | NVIDIA PSIRT | Hack to Create Winner GTC 2026 | NeMo Agent Toolkit & NemoClaw contributor" />
+  <meta property="og:url" content="https://colinm-sys.github.io" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif; background: #0d1117; color: #c9d1d9; line-height: 1.6; }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 860px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 2rem; color: #f0f6fc; margin-bottom: 4px; }
+    .subtitle { color: #8b949e; font-size: 1rem; margin-bottom: 32px; }
+    h2 { font-size: 1.2rem; color: #f0f6fc; border-bottom: 1px solid #21262d; padding-bottom: 8px; margin: 36px 0 16px; }
+    h3 { font-size: 1rem; color: #f0f6fc; margin: 20px 0 8px; }
+    p { margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    .badge { display: inline-block; background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 12px 16px; margin: 8px 8px 8px 0; font-size: 0.9rem; }
+    .badge .label { color: #8b949e; font-size: 0.75rem; display: block; margin-bottom: 2px; }
+    .badge .value { color: #f0f6fc; font-weight: 600; }
+    .cve { background: #161b22; border: 1px solid #da3633; border-radius: 6px; padding: 14px 16px; margin: 8px 0; }
+    .cve .cve-id { color: #ff7b72; font-weight: 700; font-size: 1rem; }
+    .cve .cve-detail { color: #8b949e; font-size: 0.85rem; margin-top: 4px; }
+    .hackathon { background: #161b22; border: 1px solid #3fb950; border-radius: 6px; padding: 14px 16px; margin: 8px 0; }
+    .hackathon .trophy { color: #3fb950; font-weight: 700; }
+    .project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 600px) { .project-grid { grid-template-columns: 1fr; } }
+    .project-card { background: #161b22; border: 1px solid #21262d; border-radius: 6px; padding: 14px 16px; }
+    .project-card .name { color: #58a6ff; font-weight: 600; margin-bottom: 4px; }
+    .project-card .desc { color: #8b949e; font-size: 0.85rem; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .tag { background: #21262d; border-radius: 4px; padding: 3px 8px; font-size: 0.78rem; color: #8b949e; }
+    .contact-links { margin-top: 8px; }
+    .contact-links a { margin-right: 16px; }
+    hr { border: none; border-top: 1px solid #21262d; margin: 8px 0; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Colin McDonough</h1>
+  <p class="subtitle">Director of Business Development & Technology Partnerships @ 50 Words LLC<br>
+  AI/ML Developer · Open Source Contributor · Security Researcher · Blockchain Forensics</p>
+
+  <h2>Credentials</h2>
+
+  <div class="hackathon">
+    <span class="trophy">🏆 Hack to Create Winner — NVIDIA GTC 2026</span><br>
+    Prize: Dell GB10 Grace Blackwell AI PC<br>
+    Built <a href="https://github.com/ColinM-sys/Dashunbored">DashUnbored</a> — AI creative OS for designers, built on NVIDIA DGX Spark (GB10)
+  </div>
+
+  <div class="hackathon">
+    <span class="trophy">Shortest Hackathon — NVIDIA GTC 2026</span><br>
+    Built <a href="https://github.com/ColinM-sys/art-302">Art 302</a> — AI-powered local art discovery using NVIDIA Nemotron
+  </div>
+
+  <div class="hackathon">
+    <span class="trophy">Spark Hack NYC 2026 — NVIDIA x Acer x Antler</span><br>
+    Built <a href="https://github.com/ColinM-sys/GridWatch">GridWatch</a> — AI urban intelligence and dispatch platform for NYC
+  </div>
+
+  <div class="hackathon">
+    <span class="trophy">Hack for Impact 2026</span><br>
+    Built <a href="https://github.com/ColinM-sys/donor-prospector">Donor Prospector</a> — AI-powered donor prospecting tool
+  </div>
+
+  <div class="hackathon">
+    <span class="trophy">SCSP National Security Hackathon 2026</span><br>
+    Built <a href="https://github.com/ColinM-sys/StraitOfConsequences">StraitOfConsequences</a> — Strait of Hormuz wargame simulation using local LLM
+  </div>
+
+  <h2>Security Research</h2>
+
+  <div class="cve">
+    <span class="cve-id">CVE-2026-24222</span> · CVSS 8.6 High · NVIDIA NemoClaw<br>
+    <span class="cve-detail">Environment variable exposure — discovered and disclosed via NVIDIA PSIRT coordinated disclosure. Credited: Colin McDonough of 50 Words.</span>
+  </div>
+
+  <div class="cve">
+    <span class="cve-id">Multiple High/Critical NVIDIA PSIRT findings submitted</span> — NeMo Agent Toolkit & NemoClaw<br>
+    <span class="cve-detail">Includes confirmed RCE PoC. Pending coordinated disclosure.</span>
+  </div>
+
+  <div class="cve">
+    <span class="cve-id">Samsung PSIRT researcher</span> — Zero-auth DLNA injection PoC confirmed on hardware<br>
+    <span class="cve-detail">Autonomous agent used. Physical security attack chains, RCE-class endpoints documented.</span>
+  </div>
+
+  <div class="cve">
+    <span class="cve-id">Blockchain Forensics</span><br>
+    <span class="cve-detail">Independently identified a $3B+ sanctions evasion network using only public APIs. Traced active USD money laundering infrastructure across five major exchanges via multi-hop token fingerprinting.</span>
+  </div>
+
+  <div class="cve">
+    <span class="cve-id">Maritime SIGINT & Vessel Tracking</span><br>
+    <span class="cve-detail">Real-time AIS decoding (NMEA 0183 / ITU-R M.1371) and geospatial vessel-tracking systems deployed on edge hardware.</span>
+  </div>
+
+  <h2>NVIDIA Open Source Contributions</h2>
+  <ul>
+    <li><strong>NVIDIA NemoClaw</strong> — merged contributor (security, testing)</li>
+    <li><strong>NVIDIA NeMo Agent Toolkit</strong> — merged contributor (security, middleware)</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="project-grid">
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/space-domain-awareness">space-domain-awareness</a></div><div class="desc">Real-time satellite tracking, conjunction alerts, HVT spotlight, and AI-adjudicated space crisis exercises on an interactive 3D globe</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/Nemo-Router">Nemo-Router</a></div><div class="desc">65-tool security orchestrator, multi-GPU swarm, self-healing 4-machine cluster</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/Dashunbored">DashUnbored</a></div><div class="desc">AI creative OS; unified dashboard connecting Adobe CC, Figma, Notion, Gmail, Google Drive, HubSpot and more into a single AI-powered workspace</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/FluxForge">FluxForge</a></div><div class="desc">Agentic image generation pipeline with PuLID Flux face preservation, multi-GPU ComfyUI orchestration</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/ForgeRunner">ForgeRunner</a></div><div class="desc">Training data quality dashboard + multi-tool AI agent with LoRA fine-tuning on Llama-3.1-Nemotron</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/GridWatch">GridWatch</a></div><div class="desc">AI-powered urban intelligence and dispatch platform for NYC; NeMo ReAct agent with 26 tools, Twilio voice integration, live sensor feeds</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/StraitOfConsequences">StraitOfConsequences</a></div><div class="desc">AI wargame simulating Strait of Hormuz crisis escalation, local LLM inference, RAG intel chat, live satellite imagery</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/DeviceTrust">DeviceTrust</a></div><div class="desc">LAN device trust monitor with hardware fingerprinting, web dashboard, and one-click firewall control</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/DevJourney">DevJourney</a></div><div class="desc">Interactive developer skill tracker — 69 weighted skills across 16 categories with radar chart and velocity tracking</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/claude-to-claude">claude-to-claude</a></div><div class="desc">Distributed self-healing multi-machine Claude bridge with transparent Anthropic API failover</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/tesla-can-boost">tesla-can-boost</a></div><div class="desc">Open-source Tesla CAN bus drive mode injection (Performance/Standard/Chill) with live dashboard</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/ai-video-studio">ai-video-studio</a></div><div class="desc">AI video generation pipeline (Remotion + ComfyUI, multi-GPU, SadTalker, Coqui TTS)</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/Claude-Discord-Bot">Claude-Discord-Bot</a></div><div class="desc">AI Discord bots with Claude, file bridging, and conversation memory</div></div>
+    <div class="project-card"><div class="name"><a href="https://github.com/ColinM-sys/Claude-Token-Tracker">Claude-Token-Tracker</a></div><div class="desc">Local web dashboard for tracking Claude Code token usage and costs</div></div>
+  </div>
+
+  <h2>Tech Stack</h2>
+
+  <h3>Languages & Frameworks</h3>
+  <div class="tag-list">
+    <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Bash</span><span class="tag">PowerShell</span><span class="tag">SQL</span><span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Tailwind CSS</span>
+  </div>
+
+  <h3>AI / ML</h3>
+  <div class="tag-list">
+    <span class="tag">NVIDIA NeMo</span><span class="tag">Ollama</span><span class="tag">Local LLMs</span><span class="tag">RAG</span><span class="tag">LoRA Fine-Tuning</span><span class="tag">GGUF</span><span class="tag">llama.cpp</span><span class="tag">LLM Security</span><span class="tag">NVIDIA NIM</span><span class="tag">Multi-Agent Systems</span><span class="tag">PyTorch</span><span class="tag">Hugging Face</span><span class="tag">CUDA</span><span class="tag">TensorRT</span>
+  </div>
+
+  <h3>Security & Red Team</h3>
+  <div class="tag-list">
+    <span class="tag">Penetration Testing</span><span class="tag">Burp Suite</span><span class="tag">Metasploit</span><span class="tag">CVE Research</span><span class="tag">NVIDIA PSIRT</span><span class="tag">Samsung PSIRT</span><span class="tag">Coordinated Vulnerability Disclosure</span><span class="tag">LLM Security</span><span class="tag">Autonomous Red Team Agents</span><span class="tag">Hardware Security</span><span class="tag">RF / SDR</span><span class="tag">WiFi Security</span>
+  </div>
+
+  <h3>Hardware & Embedded</h3>
+  <div class="tag-list">
+    <span class="tag">DGX Spark (GB10)</span><span class="tag">Jetson Orin Nano</span><span class="tag">CAN Bus</span><span class="tag">OBD2</span><span class="tag">UART</span><span class="tag">JTAG</span><span class="tag">Firmware Extraction</span><span class="tag">Edge AI</span>
+  </div>
+
+  <h3>Maritime & Geospatial</h3>
+  <div class="tag-list">
+    <span class="tag">AIS (ITU-R M.1371)</span><span class="tag">NMEA 0183</span><span class="tag">RF Protocol Engineering</span><span class="tag">Mapbox GL JS</span><span class="tag">satellite.js</span><span class="tag">Space Domain Awareness</span><span class="tag">Orbital Mechanics</span>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="contact-links">
+    <a href="mailto:cmcdonough@50words.com">cmcdonough@50words.com</a>
+    <a href="https://linkedin.com/in/colinmcdonoughmarketing">LinkedIn</a>
+    <a href="https://github.com/ColinM-sys">GitHub</a>
+  </div>
+
+</div>
+</body>
+</html>
